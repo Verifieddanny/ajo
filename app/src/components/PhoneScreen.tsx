@@ -5,11 +5,11 @@ import { Icon, Logo } from "./Icon";
 export type Scene = 0 | 1 | 2 | 3;
 
 const members = [
-  { n: "Bisi", c: "#F4A73B", img: "/images/cut-mama.webp" },
-  { n: "Tunde", c: "#3A3FD8", img: "/images/cut-techie.webp" },
-  { n: "Ngozi", c: "#2C9C6A", img: "/images/cut-trader.webp" },
-  { n: "Emeka", c: "#F2684A", img: "/images/cut-tailor.webp" },
-  { n: "Amara", c: "#8a5cf6", img: "/images/cut-student.webp" },
+  { n: "Bisi", c: "#F4A73B", img: "/images/sm/cut-mama.webp" },
+  { n: "Tunde", c: "#3A3FD8", img: "/images/sm/cut-techie.webp" },
+  { n: "Ngozi", c: "#2C9C6A", img: "/images/sm/cut-trader.webp" },
+  { n: "Emeka", c: "#F2684A", img: "/images/sm/cut-tailor.webp" },
+  { n: "Amara", c: "#8a5cf6", img: "/images/sm/cut-student.webp" },
 ];
 
 function Avatar({ m, size = 30, ring }: { m: (typeof members)[number]; size?: number; ring?: boolean }) {

@@ -154,7 +154,7 @@ function Hero() {
           style={{ ["--r" as string]: `${s.r}deg` }}
         >
           <div className="floaty relative" style={{ animationDelay: `${i * -1.3}s` }}>
-            <Sticker src={s.src} color={s.blob} priority={i < 2} sizes="220px" />
+            <Sticker src={s.src} color={s.blob} priority sizes="220px" />
           </div>
         </div>
       ))}
@@ -217,7 +217,7 @@ function Hero() {
       {/* mobile sticker row */}
       <div className="relative z-10 mt-12 flex justify-center gap-2 px-4 md:hidden">
         {stickers.slice(0, 3).map((s) => (
-          <Sticker key={s.src} src={s.src} color={s.blob} sizes="120px" className="w-[30%]" />
+          <Sticker key={s.src} src={s.src.replace("/images/", "/images/sm/")} color={s.blob} sizes="120px" className="w-[30%]" />
         ))}
       </div>
     </section>
@@ -630,7 +630,7 @@ function Record() {
           <div className="rec-card rounded-[28px] border border-cream/10 bg-cream/[0.04] p-7 backdrop-blur">
             <div className="flex items-center gap-3">
               <span className="relative h-12 w-12 overflow-hidden rounded-full bg-marigold">
-                <Image src="/images/cut-trader.webp" alt="" fill sizes="48px" className="object-cover object-top" />
+                <Image src="/images/sm/cut-trader.webp" alt="" fill sizes="48px" className="object-cover object-top" />
               </span>
               <div>
                 <div className="font-medium">Ngozi A.</div>
