@@ -70,7 +70,7 @@ sequenceDiagram
 | `contracts/ajo` | The Ajo Soroban contract (Rust, `soroban-sdk` 28) and its tests |
 | `contracts/demo-usdc` | A SEP-41 demo token built on OpenZeppelin `stellar-tokens` 0.8, with a capped public `faucet` so anyone can try Ajo without a trustline. **It is not real USDC.** |
 | `scripts/demo-cycle.sh` | Runs a complete 3-member circle on testnet from the CLI, with real transactions |
-| `app` | The web app (Next.js 16, React 19, Tailwind 4, GSAP, Lenis, `@stellar/stellar-sdk`, Freighter). Typed contract clients in `app/src/contracts` are generated with `stellar contract bindings typescript` |
+| `app` | The web app (Next.js 16, React 19, Tailwind 4, GSAP, Lenis, `@stellar/stellar-sdk`, Varial wallet via `@stellar/freighter-api`). Typed contract clients in `app/src/contracts` are generated with `stellar contract bindings typescript` |
 
 ## How to run
 
@@ -86,7 +86,7 @@ cd app && npm install && npm run dev
 Open http://localhost:3000, click **Open app**, then **Try it instantly**. That creates a guest testnet wallet
 in your browser and funds it with Friendbot. Use **Get 1,000 demo USDC**, then start a circle with the
 **Demo** frequency (2-minute rounds). To fill the circle, open the invite link in a second browser profile (or a
-private window) and join with another guest wallet. Freighter on Testnet works too.
+private window) and join with another guest wallet. The Varial wallet (formerly Freighter) on Testnet works too.
 
 **Contract tests:**
 
@@ -129,7 +129,7 @@ Errors: `NotFound 1`, `InvalidParams 2`, `NotOpen 3`, `NotActive 4`, `AlreadyMem
 ## Honest status
 
 Done and verified on testnet: creating, joining, leaving, auto-debit, collateral cover for misses, settling,
-payouts, collateral refunds and reputation. The web app does all of these with Freighter or a guest wallet.
+payouts, collateral refunds and reputation. The web app does all of these with the Varial wallet (formerly Freighter) or a guest wallet.
 
 Not done yet:
 

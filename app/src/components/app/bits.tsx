@@ -170,7 +170,7 @@ export function TopBar() {
               {open && (
                 <div className="absolute right-0 top-12 w-64 rounded-2xl border border-line bg-paper p-2 shadow-xl">
                   <div className="px-3 py-2 text-[12px] text-mute">
-                    {wallet.kind === "guest" ? "Guest wallet (kept in this browser)" : "Freighter"}
+                    {wallet.kind === "guest" ? "Guest wallet (kept in this browser)" : "Varial wallet"}
                   </div>
                   <button
                     onClick={() => navigator.clipboard.writeText(wallet.address)}

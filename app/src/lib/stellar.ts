@@ -61,12 +61,12 @@ export async function fundWithFriendbot(address: string) {
 
 export async function connectFreighter(): Promise<Wallet> {
   const conn = await freighter.isConnected();
-  if (!conn.isConnected) throw new Error("Freighter isn't installed in this browser");
+  if (!conn.isConnected) throw new Error("Varial (formerly Freighter) isn't installed in this browser");
   const access = await freighter.requestAccess();
   if (access.error) throw new Error(String(access.error.message ?? access.error));
   const net = await freighter.getNetworkDetails();
   if (net.networkPassphrase && net.networkPassphrase !== NETWORK_PASSPHRASE) {
-    throw new Error("Switch Freighter to Testnet, then connect again");
+    throw new Error("Switch Varial to Testnet, then connect again");
   }
   const address = access.address;
   return {

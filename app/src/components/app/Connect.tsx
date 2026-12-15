@@ -5,7 +5,7 @@ import { Icon } from "@/components/Icon";
 import { useWallet } from "@/components/WalletProvider";
 import { Spinner } from "./bits";
 
-/** Shown when no wallet is connected: Freighter, or a one-click guest wallet for trying it out. */
+/** Shown when no wallet is connected: Varial (formerly Freighter), or a one-click guest wallet for trying it out. */
 export function Connect() {
   const { connect, connecting } = useWallet();
   return (
@@ -44,8 +44,8 @@ export function Connect() {
               <Icon name="wallet" size={24} />
             </span>
             <span className="flex-1">
-              <span className="block text-[16px] font-semibold">Connect Freighter</span>
-              <span className="block text-[13px] text-mute">Set it to Testnet first</span>
+              <span className="block text-[16px] font-semibold">Connect Varial</span>
+              <span className="block text-[13px] text-mute">Formerly Freighter · set it to Testnet first</span>
             </span>
             <Icon name="arrow-right" size={18} className="transition group-hover:translate-x-1" />
           </button>
