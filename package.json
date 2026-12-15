@@ -1,0 +1,11 @@
+{
+  "name": "ajo",
+  "private": true,
+  "scripts": {
+    "setup": "npm --prefix app install",
+    "dev": "npm --prefix app run dev",
+    "build": "npm --prefix app run build",
+    "test": "cargo test",
+    "demo:cycle": "bash scripts/demo-cycle.sh"
+  }
+}

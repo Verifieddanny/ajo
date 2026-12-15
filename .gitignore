@@ -1,0 +1,13 @@
+target/
+node_modules/
+.env
+.env.local
+.DS_Store
+.next/
+design-source/
+app/tsconfig.tsbuildinfo
+app/.next/
+
+media/
+scripts/
+docs/
