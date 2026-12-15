@@ -154,7 +154,7 @@ function Hero() {
           style={{ ["--r" as string]: `${s.r}deg` }}
         >
           <div className="floaty relative" style={{ animationDelay: `${i * -1.3}s` }}>
-            <Sticker src={s.src} color={s.blob} sizes="220px" />
+            <Sticker src={s.src} color={s.blob} priority sizes="(max-width: 767px) 1px, 220px" />
           </div>
         </div>
       ))}

@@ -1,0 +1,24 @@
+{
+ "widths": [
+  128,
+  256,
+  384,
+  480,
+  640,
+  828,
+  1080,
+  1440
+ ],
+ "images": {
+  "ankara-tile.webp": 480,
+  "circle-room.webp": 1600,
+  "cut-friends.webp": 1040,
+  "cut-mama.webp": 520,
+  "cut-student.webp": 560,
+  "cut-tailor.webp": 560,
+  "cut-techie.webp": 560,
+  "cut-trader.webp": 520,
+  "hand-phone.webp": 750,
+  "market.webp": 1440
+ }
+}
