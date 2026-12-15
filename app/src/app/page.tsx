@@ -154,7 +154,7 @@ function Hero() {
           style={{ ["--r" as string]: `${s.r}deg` }}
         >
           <div className="floaty relative" style={{ animationDelay: `${i * -1.3}s` }}>
-            <Sticker src={s.src} color={s.blob} priority sizes="220px" />
+            <Sticker src={s.src} color={s.blob} sizes="220px" />
           </div>
         </div>
       ))}
@@ -217,7 +217,7 @@ function Hero() {
       {/* mobile sticker row */}
       <div className="relative z-10 mt-12 flex justify-center gap-2 px-4 md:hidden">
         {stickers.slice(0, 3).map((s) => (
-          <Sticker key={s.src} src={s.src.replace("/images/", "/images/sm/")} color={s.blob} sizes="120px" className="w-[30%]" />
+          <Sticker key={s.src} src={s.src.replace("/images/", "/images/sm/")} color={s.blob} priority sizes="120px" className="w-[30%]" />
         ))}
       </div>
     </section>
@@ -231,9 +231,11 @@ function Marquee() {
   const row = [...words, ...words];
   return (
     <div className="relative overflow-hidden border-y border-ink/10 bg-ink py-5 text-cream">
-      <div className="marquee flex w-max items-center gap-10 whitespace-nowrap">
+      {/* no gap on the track: each item carries its own trailing space, so the two halves are exactly equal
+          and the -50% loop point is seamless */}
+      <div className="marquee flex w-max items-center whitespace-nowrap">
         {[...row, ...row].map((w, i) => (
-          <span key={i} className="flex items-center gap-10">
+          <span key={i} className="flex items-center gap-10 pr-10">
             <span className="display text-[clamp(28px,3.4vw,46px)]">{w}</span>
             <span className="ankara h-7 w-7 rounded-full" />
           </span>
@@ -325,7 +327,9 @@ function Problem() {
           sizes="(max-width: 1320px) 100vw, 1320px"
           className="problem-img object-cover"
         />
-        <div className="absolute inset-0 bg-gradient-to-t from-ink/60 via-transparent to-transparent" />
+        {/* phones: the quote covers most of the photo, so darken all of it for contrast */}
+        <div className="absolute inset-0 bg-ink/45 md:hidden" />
+        <div className="absolute inset-0 bg-gradient-to-t from-ink/80 via-ink/20 to-transparent md:from-ink/60 md:via-transparent" />
         <div className="absolute bottom-6 left-6 right-6 flex flex-wrap items-end justify-between gap-4 md:bottom-10 md:left-10 md:right-10">
           <div className="max-w-[460px] font-display text-[clamp(22px,2.4vw,34px)] font-semibold leading-tight tracking-tight text-cream">
             &ldquo;Whose turn is it this week?&rdquo; shouldn&apos;t depend on who you trust.
